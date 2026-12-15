@@ -6,7 +6,7 @@ Data: 15/12/2026. Repositório chmoreira12/dr-bruno-ribeiro. Branch main. Reposi
 | Etapa | Entrega | Estado |
 | --- | --- | --- |
 | R00 | Arquitetura, documentação e direção visual | Implementado |
-| R01 | Bootstrap Angular, lockfile, JSON modular e tela provisória | Implementado, validação local pendente |
+| R01 | Bootstrap Angular, lockfile, JSON modular e tela provisória | Concluído — 5 testes e build aprovados em ambiente local |
 | R02 | Retrato original, hero definitivo, navbar e layout interativo | Pendente |
 | R03 | QA visual, responsividade, testes e build | Pendente |
 | R04 | Cloudflare e CI/CD, publicação autorizada | Pendente |
@@ -22,3 +22,6 @@ Data: 15/12/2026. Repositório chmoreira12/dr-bruno-ribeiro. Branch main. Reposi
 
 ## Registro de continuidade
 A cada checkpoint registrar data, commit de implementação real, testes efetivamente executados, feedback, limitações e próximo passo. Não inventar resultados. Consultar git log para o SHA do commit inicial que contém este arquivo (não autorreferenciar SHA ainda inexistente).
+
+## R01 — validação local confirmada em 15/12/2026
+- Proprietário clonou a main, executou npm ci (292 pacotes instalados, 0 vulnerabilidades reportadas), npm run validate e npm start. Vitest: 5/5 testes aprovados; build de produção concluído em 1,884 s, bundle inicial 113,39 kB (34,66 kB estimados de transferência). ng serve iniciou em http://localhost:4200/. Avisos de depreciação e allow-scripts não impediram a validação; não foi necessário aprovar scripts indiscriminadamente. Evidência: log compartilhado pelo proprietário. R01 concluído. Próximo R02: retrato e layout definitivo.
