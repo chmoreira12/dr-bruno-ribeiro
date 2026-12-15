@@ -9,7 +9,7 @@ Data: 15/12/2026. Repositório chmoreira12/dr-bruno-ribeiro. Branch main. Reposi
 | R01 | Bootstrap Angular, lockfile, JSON modular e tela provisória | Concluído — 5 testes e build aprovados em ambiente local |
 | R02 | Retrato original, hero definitivo, navbar e layout interativo | Implementado; retrato integrado, validação conjunta pendente |
 | R03 | QA visual, responsividade, testes e build | Pendente |
-| R04 | Cloudflare e CI/CD, publicação autorizada | Pendente |
+| R04 | Cloudflare e CI/CD, publicação autorizada | Autorizado; configuração versionada, conexão e deploy pendentes |
 | R05 | Replicação comercial | Pendente |
 
 ## Evidências e decisões
@@ -46,3 +46,6 @@ A cada checkpoint registrar data, commit de implementação real, testes efetiva
 - Pedido do proprietário: substituir aviso na apresentação pela especialização e ativar seu WhatsApp no painel Contato. Campo opcional hero.specialization com 'Atuação em Direito Empresarial e Societário', sem alegar pós-graduação ou credencial específica. portfolioWhatsapp preenchido com o mesmo contato profissional autorizado no modelo Helena, separado dos contatos fictícios do advogado. Botão Fale comigo com ícone WhatsApp, número somente no link e mensagem sobre o modelo; aviso de ficção preservado no rodapé e noindex mantido. Testes adaptados, execução pendente. Sem alterações nas demais seções, dependências ou publicação.
 
 - Ajuste solicitado para apresentação local: retirado aviso longo de modelo fictício do rodapé, mantendo título de portfólio profissional. Modo demo, noindex e mensagem WhatsApp sobre o modelo preservados. Antes de publicação pública, revisar identificação clara do caráter fictício para não confundir visitantes com atendimento jurídico real. Teste atualizado; execução pendente.
+
+## R04 — autorização de publicação sem domínio próprio
+- Proprietário autorizou publicação somente como modelo, sem domínio particular. Escolha: Cloudflare Workers Static Assets, Worker dr-bruno-ribeiro, workers.dev, plano Free, sem backend/DNS. Base anterior 5f471e1d429dd15e7d2916cb4f29a4f43cf21f12 sem checks registrados. Adicionados wrangler.jsonc e public/_headers (X-Robots-Tag noindex, nofollow), mantido meta robots. Texto do contato identifica modelo fictício para publicação pública; hero e rodapé preservados conforme preferência. Não alteradas dependências. docs/RELEASE.md contém passos de validação e conexão. Sem acesso direto à conta Cloudflare nesta sessão; nenhum deploy ou build/teste desta revisão confirmado. Próximo: proprietário validar localmente, conectar GitHub no painel Cloudflare, conferir URL e funcionamento, registrar evidência. Sem criar domínio, plano pago ou pipeline redundante.

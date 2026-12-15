@@ -35,7 +35,7 @@ package-lock.json
 angular.json
 tsconfig*.json
 ```
-Componentes adicionais só se simplificarem a leitura/reuso (por exemplo, card e navbar). Não introduzir serviços/facades/repositórios para conteúdo estático. Configuração Cloudflare futura, sem backend.
+Componentes adicionais só se simplificarem a leitura/reuso (por exemplo, card e navbar). Não introduzir serviços/facades/repositórios para conteúdo estático. Cloudflare Workers Static Assets via wrangler.jsonc, sem backend e sem domínio próprio.
 
 ## Módulos
 O array sections em lawyer.json controla ordem, menu e conteúdo. Cada módulo tem id único em slug, label, title, intro, kind (cards/about/contact), enabled, items, paragraphs opcional. Cards: title, description, icon (ID em icons.svg), detail opcional, enabled opcional. visibleSections descarta módulos desativados, inválidos, repetidos e cards vazios. Adicionar um módulo cards não exige HTML novo. Exemplo:
@@ -63,4 +63,4 @@ Trajetória está ativa imediatamente após Sobre, com quatro cards de formaçã
 - Nada publicado sem autorização.
 
 ### Contato e especialização (R02)
-hero.specialization é opcional e exibido abaixo dos CTAs. O proprietário autorizou reutilizar seu WhatsApp profissional no campo portfolioWhatsapp para interessados no modelo; mensagem sobre o portfólio e identificação fictícia no rodapé permanecem. Número não é mostrado por extenso. Contatos do personagem continuam nulos.
+hero.specialization é opcional e exibido abaixo dos CTAs. O proprietário autorizou reutilizar seu WhatsApp profissional no campo portfolioWhatsapp para interessados no modelo; mensagem sobre o portfólio preservada; identificação fictícia transferida para o texto de contato antes da publicação. Número não é mostrado por extenso. Contatos do personagem continuam nulos.

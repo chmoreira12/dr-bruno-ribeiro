@@ -1,0 +1,9 @@
+{
+  "name": "dr-bruno-ribeiro",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist/dr-bruno-ribeiro/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
