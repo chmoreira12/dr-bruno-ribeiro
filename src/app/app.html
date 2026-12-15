@@ -79,6 +79,6 @@
   <div class="container footer-inner">
     <a class="brand" href="#inicio"><span class="monogram" aria-hidden="true">{{ lawyer.identity.monogram }}</span><span><strong>{{ lawyer.identity.name }}</strong><small>{{ lawyer.identity.subtitle }}</small></span></a>
     <nav aria-label="Navegação do rodapé">@for (section of sections; track section.id) { <a [href]="'#' + section.id">{{ section.label }}</a> }</nav>
-    <div class="footer-bottom"><span>Portfólio profissional — {{ lawyer.identity.name }}</span>@if (lawyer.demo) { <span>Modelo fictício · Sem atendimento jurídico.</span> }</div>
+    <div class="footer-bottom"><span>Portfólio profissional — {{ lawyer.identity.name }}</span></div>
   </div>
 </footer>

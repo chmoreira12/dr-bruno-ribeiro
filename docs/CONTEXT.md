@@ -44,3 +44,5 @@ A cada checkpoint registrar data, commit de implementação real, testes efetiva
 
 ## R02 — especialização e contato
 - Pedido do proprietário: substituir aviso na apresentação pela especialização e ativar seu WhatsApp no painel Contato. Campo opcional hero.specialization com 'Atuação em Direito Empresarial e Societário', sem alegar pós-graduação ou credencial específica. portfolioWhatsapp preenchido com o mesmo contato profissional autorizado no modelo Helena, separado dos contatos fictícios do advogado. Botão Fale comigo com ícone WhatsApp, número somente no link e mensagem sobre o modelo; aviso de ficção preservado no rodapé e noindex mantido. Testes adaptados, execução pendente. Sem alterações nas demais seções, dependências ou publicação.
+
+- Ajuste solicitado para apresentação local: retirado aviso longo de modelo fictício do rodapé, mantendo título de portfólio profissional. Modo demo, noindex e mensagem WhatsApp sobre o modelo preservados. Antes de publicação pública, revisar identificação clara do caráter fictício para não confundir visitantes com atendimento jurídico real. Teste atualizado; execução pendente.

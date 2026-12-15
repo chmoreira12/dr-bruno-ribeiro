@@ -76,7 +76,7 @@ describe('Bruno Ribeiro portfolio', () => {
     expect(root.querySelector('#contato')?.textContent).not.toContain(lawyer.portfolioWhatsapp!);
     expect(root.querySelector('.contact-status')).toBeNull();
     expect(root.querySelector('.specialization')?.textContent?.trim()).toBe(lawyer.hero.specialization);
-    expect(root.querySelector('.footer-bottom')?.textContent).toContain('Modelo fictício');
+    expect(root.querySelector('.footer-bottom')?.textContent?.trim()).toBe('Portfólio profissional — ' + lawyer.identity.name);
     expect(root.querySelector('.hero-photo img')?.getAttribute('src')).toBe(lawyer.images.hero);
   });
   it('renders the approved portrait and restores the monogram if loading fails', async () => {
