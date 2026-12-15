@@ -1,7 +1,7 @@
 # Produto e arquitetura
 
 ## Escopo
-Site institucional de uma página, PT-BR, com objetivo de venda e replicação para advogados. Segundo modelo independente: Dr. Bruno Ribeiro. Conteúdo de exemplo conciso e genérico, com áreas Empresarial, Contratual, Civil e Consumidor (escolhas editoriais ajustáveis). Não presumir especialização ou experiência real. Priorizar exposição de conteúdo, não plataforma de atendimento.
+Site institucional de uma página, PT-BR, com objetivo de venda e replicação para advogados. Segundo modelo independente: Dr. Bruno Ribeiro. Conteúdo de exemplo conciso e especializado em uma única área: Direito Empresarial. Cards descrevem serviços dentro desse campo — consultoria empresarial, contratos empresariais, direito societário e prevenção de conflitos — e não quatro especialidades independentes. Não presumir especialização ou experiência real. Priorizar exposição de conteúdo, não plataforma de atendimento.
 
 ## Estrutura
 ```text
@@ -53,7 +53,7 @@ O array sections em lawyer.json controla ordem, menu e conteúdo. Cada módulo t
   ]
 }
 ```
-Trajetória está desativada por padrão para reduzir informações. Sobre, áreas e contato ativos. Não inventar títulos de instituições/registro ou contatos; placeholders nulos. portfolioWhatsapp separado dos contatos do profissional, só ativar com autorização e mensagem sobre o modelo. Em réplica real: alterar JSON, tokens, mídia e metadados estáticos; conferir resíduos de cliente, validade de links e normas de publicidade.
+Trajetória está desativada por padrão para reduzir informações. Sobre, atuação empresarial e contato ativos. Não inventar títulos de instituições/registro ou contatos; placeholders nulos. portfolioWhatsapp separado dos contatos do profissional, só ativar com autorização e mensagem sobre o modelo. Em réplica real: alterar JSON, tokens, mídia e metadados estáticos; conferir resíduos de cliente, validade de links e normas de publicidade.
 
 ## Aceite
 - Design distinto da Helena, limpo, neutro, com boa legibilidade e cards bem separados do fundo.

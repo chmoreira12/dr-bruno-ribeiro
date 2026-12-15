@@ -25,3 +25,6 @@ A cada checkpoint registrar data, commit de implementação real, testes efetiva
 
 ## R01 — validação local confirmada em 15/12/2026
 - Proprietário clonou a main, executou npm ci (292 pacotes instalados, 0 vulnerabilidades reportadas), npm run validate e npm start. Vitest: 5/5 testes aprovados; build de produção concluído em 1,884 s, bundle inicial 113,39 kB (34,66 kB estimados de transferência). ng serve iniciou em http://localhost:4200/. Avisos de depreciação e allow-scripts não impediram a validação; não foi necessário aprovar scripts indiscriminadamente. Evidência: log compartilhado pelo proprietário. R01 concluído. Próximo R02: retrato e layout definitivo.
+
+## R02 — definição de nicho
+- Proprietário solicitou uma área específica, em vez de várias especialidades. Escolhido Direito Empresarial pela aderência à identidade corporativa neutra e pela diferenciação do modelo Helena. Atualizados hero, subtítulo, Sobre, SEO e quatro cards de serviços empresariais: consultoria, contratos, societário e prevenção de conflitos. Mantida arquitetura modular, sem alterar dependências. Retrato e layout definitivo ainda pendentes; os cinco testes aprovados anteriormente se referem à base R01, não à revisão de conteúdo.

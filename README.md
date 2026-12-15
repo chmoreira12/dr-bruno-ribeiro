@@ -1,6 +1,6 @@
 # Dr. Bruno Ribeiro — portfólio jurídico
 
-Segundo modelo comercial de portfólio jurídico da coleção chmoreira12. Identidade própria: grafite, cinza mineral, off-white e aço azulado. Bruno é um personagem fictício criado para demonstrar o produto, não uma pessoa identificada ou um prestador de serviços.
+Segundo modelo comercial de portfólio jurídico da coleção chmoreira12, com foco exclusivo em Direito Empresarial. Identidade própria: grafite, cinza mineral, off-white e aço azulado. Bruno é um personagem fictício criado para demonstrar o produto, não uma pessoa identificada ou um prestador de serviços.
 
 ## Comece aqui
 - [AGENTS.md](AGENTS.md) — regras de continuidade e implementação.

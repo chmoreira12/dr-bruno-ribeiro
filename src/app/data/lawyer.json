@@ -4,56 +4,56 @@
   "identity": {
     "monogram": "BR",
     "name": "Dr. Bruno Ribeiro",
-    "subtitle": "Advocacia e Consultoria Jurídica",
+    "subtitle": "Advocacia Empresarial",
     "registration": "",
     "location": ""
   },
   "hero": {
-    "eyebrow": "Advocacia e estratégia jurídica",
-    "description": "Clareza para decidir. Técnica para agir."
+    "eyebrow": "Direito Empresarial",
+    "description": "Assessoria jurídica para decisões e negócios."
   },
   "sections": [
     {
       "id": "atuacao",
-      "label": "Áreas de atuação",
-      "title": "Soluções jurídicas",
-      "intro": "Assessoria e orientação para pessoas e empresas.",
+      "label": "Atuação",
+      "title": "Direito Empresarial",
+      "intro": "Assessoria jurídica voltada à rotina, à proteção e ao desenvolvimento de empresas.",
       "kind": "cards",
       "enabled": true,
       "items": [
         {
-          "title": "Direito Empresarial",
-          "description": "Orientação jurídica para negócios.",
+          "title": "Consultoria empresarial",
+          "description": "Orientação jurídica nas decisões do negócio.",
           "icon": "business",
-          "detail": "Organização de relações empresariais, análise de riscos e assessoria preventiva."
+          "detail": "Análise das demandas jurídicas da empresa e suporte preventivo à gestão."
         },
         {
-          "title": "Direito Contratual",
-          "description": "Segurança nas relações contratuais.",
+          "title": "Contratos empresariais",
+          "description": "Elaboração, revisão e negociação de contratos.",
           "icon": "contract",
-          "detail": "Elaboração, revisão e análise de contratos e instrumentos jurídicos."
+          "detail": "Análise de cláusulas, obrigações e riscos nas relações comerciais."
         },
         {
-          "title": "Direito Civil",
-          "description": "Direitos, obrigações e patrimônio.",
-          "icon": "civil",
-          "detail": "Orientação em relações patrimoniais, obrigações e responsabilidade civil."
+          "title": "Direito societário",
+          "description": "Organização das relações entre sócios.",
+          "icon": "layers",
+          "detail": "Orientação sobre constituição de sociedades, alterações contratuais e acordos de sócios."
         },
         {
-          "title": "Direito do Consumidor",
-          "description": "Orientação nas relações de consumo.",
+          "title": "Prevenção de conflitos",
+          "description": "Gestão de riscos e controvérsias empresariais.",
           "icon": "shield",
-          "detail": "Análise de questões relacionadas a produtos, serviços e relações de consumo."
+          "detail": "Avaliação de riscos jurídicos e orientação na negociação de conflitos relacionados ao negócio."
         }
       ]
     },
     {
       "id": "sobre",
       "label": "Sobre",
-      "title": "Técnica, estratégia e proximidade.",
-      "intro": "Uma abordagem jurídica orientada pela análise cuidadosa de cada demanda, pela comunicação clara e pela responsabilidade.",
+      "title": "O Direito a serviço dos negócios.",
+      "intro": "Uma atuação voltada à realidade de empresários e gestores, combinando conhecimento jurídico, visão estratégica e comunicação objetiva.",
       "paragraphs": [
-        "O perfil proposto combina consultoria preventiva, análise de contratos e orientação em questões civis e empresariais, com atenção às particularidades de cada caso."
+        "O trabalho reúne consultoria preventiva, análise de contratos e orientação societária, com atenção às necessidades de cada negócio e aos riscos jurídicos de suas decisões."
       ],
       "kind": "about",
       "enabled": true,
@@ -106,8 +106,8 @@
     "heroHeight": 1500
   },
   "seo": {
-    "title": "Dr. Bruno Ribeiro | Advocacia e Consultoria Jurídica",
-    "description": "Modelo de portfólio jurídico com personagem fictício. Não oferece atendimento jurídico.",
+    "title": "Dr. Bruno Ribeiro | Advocacia Empresarial",
+    "description": "Portfólio jurídico de exemplo com foco em Direito Empresarial. Personagem fictício, sem prestação de serviços jurídicos.",
     "canonical": null
   }
 }
