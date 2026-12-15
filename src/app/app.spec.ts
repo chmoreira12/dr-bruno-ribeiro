@@ -2,7 +2,7 @@ import { TestBed } from '@angular/core/testing';
 import { App } from './app';
 import { lawyer, visibleSections } from './data/lawyer';
 
-describe('Bruno Ribeiro foundation', () => {
+describe('Bruno Ribeiro portfolio', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({ imports: [App] }).compileComponents();
   });
@@ -44,6 +44,31 @@ describe('Bruno Ribeiro foundation', () => {
     expect(careerCards.length).toBe(practiceCards.length);
     expect(root.querySelectorAll('#trajetoria .card details summary').length).toBe(4);
     expect(root.querySelector('nav a[href="#trajetoria"]')?.textContent?.trim()).toBe('Trajetória');
+  });
+  it('supports a mobile menu with Escape and section selection', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const root = fixture.nativeElement as HTMLElement;
+    const button = root.querySelector<HTMLButtonElement>('.menu-toggle')!;
+    button.click(); fixture.detectChanges();
+    expect(button.getAttribute('aria-expanded')).toBe('true');
+    root.querySelector<HTMLAnchorElement>('#main-navigation a[href="#sobre"]')!.click(); fixture.detectChanges();
+    expect(button.getAttribute('aria-expanded')).toBe('false');
+    button.click(); fixture.detectChanges();
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })); fixture.detectChanges();
+    expect(button.getAttribute('aria-expanded')).toBe('false');
+  });
+  it('has no broken internal links and no external contact in the unconfigured model', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const root = fixture.nativeElement as HTMLElement;
+    for (const link of root.querySelectorAll('a[href]')) {
+      const href = link.getAttribute('href')!;
+      expect(href.startsWith('#')).toBe(true);
+      expect(root.querySelector(href)).not.toBeNull();
+    }
+    expect(root.querySelector('.contact-status')).not.toBeNull();
+    expect(root.querySelector('.hero-art')).not.toBeNull();
   });
   it('keeps fictional profile contacts and OAB unset', () => {
     expect(lawyer.demo).toBe(true);

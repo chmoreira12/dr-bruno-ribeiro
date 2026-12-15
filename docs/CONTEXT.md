@@ -7,7 +7,7 @@ Data: 15/12/2026. Repositório chmoreira12/dr-bruno-ribeiro. Branch main. Reposi
 | --- | --- | --- |
 | R00 | Arquitetura, documentação e direção visual | Implementado |
 | R01 | Bootstrap Angular, lockfile, JSON modular e tela provisória | Concluído — 5 testes e build aprovados em ambiente local |
-| R02 | Retrato original, hero definitivo, navbar e layout interativo | Pendente |
+| R02 | Retrato original, hero definitivo, navbar e layout interativo | Interface implementada; retrato e aceite pendentes |
 | R03 | QA visual, responsividade, testes e build | Pendente |
 | R04 | Cloudflare e CI/CD, publicação autorizada | Pendente |
 | R05 | Replicação comercial | Pendente |
@@ -31,3 +31,7 @@ A cada checkpoint registrar data, commit de implementação real, testes efetiva
 
 ## R02 — trajetória profissional
 - Proprietário solicitou mais uma seção abaixo do Sobre, com cards exatamente iguais aos de Atuação. Reativado módulo trajetoria no JSON, com título Formação e experiência e quatro itens fictícios genéricos (formação acadêmica, aperfeiçoamento profissional, experiência profissional, carreira e desenvolvimento). Mesmo kind cards e template/CSS existente, sem duplicação; todos com detalhes expansíveis. Menu atualizado automaticamente. Adicionado sexto teste para verificar ordem, quantidade, estrutura comum e navegação. Validação local desta revisão pendente. Retrato e layout definitivo continuam pendentes; Helena intacta.
+
+## R02 — evolução visual e editorial
+- Proprietário considerou tela simples; substituída fundação por composição completa: navbar sticky e menu mobile, hero com luz aço/grafite e monograma geométrico provisório até retrato, CTA de navegação, duas grades idênticas de cards com elevação e luz radial seguindo ponteiro, Sobre em painel editorial escuro, Contato e rodapé. Foto real futura já suportada por JSON e fallback de erro; não inventar asset. Conteúdo de trajetória e Sobre ampliado sem instituições, registros ou resultados inventados. Contato não configurado mantém status informativo, sem link falso. Indicação de ficção preservada.
+- Arquitetura modular e dependências intactas. Oito testes previstos (incluindo navegação mobile e destinos). Nenhum teste/build ou revisão visual desta revisão executado; R01 aprovado anteriormente. Próximo: git pull, npm run validate, revisar navegador e integrar retrato original. Sem publicação.

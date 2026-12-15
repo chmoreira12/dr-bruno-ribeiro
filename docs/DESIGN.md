@@ -27,3 +27,6 @@ Tipografia sans-serif editorial, system-ui inicialmente, títulos de peso 500–
 
 ## Responsividade e QA
 Testar 360, 390, 768, 1024, 1440px. Cards 4/2/1 colunas conforme largura, sem depender de hover para acessar informação. Foco visível, semântica, contraste AA como alvo, navegação teclado, toque. Foto WebP otimizada com dimensões/alt. A primeira tela de fundação não é aceite do layout final.
+
+## R02 — implementação visual
+Interface completa implementada: hero grafite, monograma BR geométrico provisório com luz suave enquanto retrato não existe, máscara preparada para foto real; navbar sticky, dois grids iguais de 4/2/1 cards, luz radial localizada via pointermove e variáveis CSS, elevação de 8px, ícones, numeração editorial, detalhes nativos; Sobre e Contato em painéis escuros. Fundo mineral #e0e3e3 e superfície #f7f8f7, bordas #b4bec2 para contraste. Transições e iluminação decorativa desativadas em reduced motion. Conteúdo nunca depende de hover. Aceite visual/testes pendentes.

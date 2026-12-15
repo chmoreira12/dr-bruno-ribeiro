@@ -1,35 +1,84 @@
-<main class="foundation">
-  <div class="foundation-copy">
-    <div class="monogram" aria-hidden="true">{{ lawyer.identity.monogram }}</div>
-    <p class="eyebrow">{{ lawyer.hero.eyebrow }}</p>
-    <h1>{{ lawyer.identity.name }}</h1>
-    <p class="lead">{{ lawyer.hero.description }}</p>
-    <nav aria-label="Módulos previstos">
-      @for (section of sections; track section.id) {
-        <a [href]="'#' + section.id">{{ section.label }}</a>
-      }
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="header">
+  <div class="container header-inner">
+    <a class="brand" href="#inicio" (click)="closeMenu()">
+      @if (lawyer.images.logo) { <img class="brand-logo" [src]="lawyer.images.logo" alt="" width="46" height="46"> }
+      @else { <span class="monogram" aria-hidden="true">{{ lawyer.identity.monogram }}</span> }
+      <span><strong>{{ lawyer.identity.name }}</strong><small>{{ lawyer.identity.subtitle }}</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="main-navigation" [attr.aria-expanded]="menuOpen()" [attr.aria-label]="menuOpen() ? 'Fechar menu' : 'Abrir menu'" (click)="toggleMenu()"><svg aria-hidden="true"><use [attr.href]="menuOpen() ? 'images/icons.svg#close' : 'images/icons.svg#menu'"></use></svg></button>
+    <nav id="main-navigation" class="navigation" [class.open]="menuOpen()" aria-label="Navegação principal">
+      <a href="#inicio" (click)="closeMenu()">Início</a>
+      @for (section of sections; track section.id) { <a [href]="'#' + section.id" (click)="closeMenu()">{{ section.label }}</a> }
     </nav>
-    @if (lawyer.demo) { <p class="notice">Modelo de portfólio · Personagem fictício.</p> }
   </div>
-  <div class="modules">
-    @for (section of sections; track section.id) {
-      <section [id]="section.id" class="module">
-        <p class="eyebrow">{{ section.label }}</p>
-        <h2>{{ section.title }}</h2>
-        <p>{{ section.intro }}</p>
-        @for (paragraph of section.paragraphs ?? []; track $index) { <p>{{ paragraph }}</p> }
-        @if (section.kind === 'cards') {
-          <div class="cards">
-            @for (item of section.items; track $index) {
-              <article class="card">
-                <svg aria-hidden="true"><use [attr.href]="'images/icons.svg#' + item.icon"></use></svg>
-                <h3>{{ item.title }}</h3><p>{{ item.description }}</p>
-                @if (item.detail) { <details><summary>Saiba mais</summary><p>{{ item.detail }}</p></details> }
-              </article>
-            }
-          </div>
+</header>
+<main id="conteudo">
+  <section id="inicio" class="hero" [class.with-photo]="lawyer.images.hero && !photoFailed()" aria-labelledby="hero-title">
+    @if (lawyer.images.hero && !photoFailed()) {
+      <div class="hero-photo"><img [src]="lawyer.images.hero" [alt]="lawyer.images.heroAlt" [attr.width]="lawyer.images.heroWidth" [attr.height]="lawyer.images.heroHeight" fetchpriority="high" (error)="photoFailed.set(true)"></div>
+    } @else {
+      <div class="hero-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-frame"><span>{{ lawyer.identity.monogram }}</span><i></i><small>ADVOCACIA EMPRESARIAL</small></div></div>
+    }
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span></span>{{ lawyer.hero.eyebrow }}</p>
+        <h1 id="hero-title">{{ lawyer.identity.name }}</h1>
+        <p class="lead">{{ lawyer.hero.description }}</p>
+        @if (lawyer.identity.registration || lawyer.identity.location) { <p class="identity-meta">{{ lawyer.identity.registration }} {{ lawyer.identity.location }}</p> }
+        <div class="hero-actions">
+          @if (firstSection; as section) { <a class="button primary" [href]="'#' + section.id">Conheça a atuação <span aria-hidden="true">↗</span></a> }
+          @if (contactSection; as section) { <a class="button secondary" [href]="'#' + section.id">Contato <span aria-hidden="true">↗</span></a> }
+        </div>
+        @if (lawyer.demo) { <p class="notice">Modelo de portfólio · Personagem fictício.</p> }
+      </div>
+    </div>
+    <div class="hero-rule" aria-hidden="true"></div>
+  </section>
+  <div class="modules container">
+    @for (section of sections; track section.id; let index = $index) {
+      <section [id]="section.id" class="module" [class.about-panel]="section.kind === 'about'" [class.contact-panel]="section.kind === 'contact'" [attr.aria-label]="section.label">
+        <div class="module-heading">
+          <p class="eyebrow"><span class="section-index">{{ index + 1 < 10 ? '0' : '' }}{{ index + 1 }}</span>{{ section.label }}</p>
+          <h2>{{ section.title }}</h2>
+          @if (section.intro) { <p class="section-intro">{{ section.intro }}</p> }
+        </div>
+        @switch (section.kind) {
+          @case ('cards') {
+            @if (section.paragraphs?.length) { <div class="section-body">@for (paragraph of section.paragraphs ?? []; track $index) { <p>{{ paragraph }}</p> }</div> }
+            <div class="cards">
+              @for (item of section.items; track $index) {
+                <article class="card" (pointermove)="illuminate($event)">
+                  <div class="card-top"><span class="card-icon"><svg aria-hidden="true"><use [attr.href]="'images/icons.svg#' + item.icon"></use></svg></span><span class="card-number" aria-hidden="true">{{ $index + 1 < 10 ? '0' : '' }}{{ $index + 1 }}</span></div>
+                  <h3>{{ item.title }}</h3>
+                  <p>{{ item.description }}</p>
+                  @if (item.detail) { <details><summary><span class="more">Saiba mais</span><span class="less">Fechar</span><svg aria-hidden="true"><use href="images/icons.svg#chevron"></use></svg></summary><p>{{ item.detail }}</p></details> }
+                </article>
+              }
+            </div>
+          }
+          @case ('about') {
+            <div class="about-body">
+              @for (paragraph of section.paragraphs ?? []; track $index) { <p>{{ paragraph }}</p> }
+              @if (lawyer.images.about; as image) { <img class="about-image" [src]="image" alt="" loading="lazy"> }
+            </div>
+          }
+          @case ('contact') {
+            <div class="contact-actions">
+              @if (whatsappHref; as href) { <a class="button primary" [href]="href" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="images/icons.svg#whatsapp"></use></svg>{{ lawyer.demo ? 'WhatsApp do portfólio' : 'Fale comigo' }}</a> }
+              @if (emailHref; as href) { <a class="button secondary" [href]="href"><svg aria-hidden="true"><use href="images/icons.svg#mail"></use></svg> E-mail</a> }
+              @if (!whatsappHref && !emailHref) { <div class="contact-status"><svg aria-hidden="true"><use href="images/icons.svg#chat"></use></svg><p>Canal de contato ainda não configurado.</p></div> }
+            </div>
+          }
         }
       </section>
     }
   </div>
 </main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <a class="brand" href="#inicio"><span class="monogram" aria-hidden="true">{{ lawyer.identity.monogram }}</span><span><strong>{{ lawyer.identity.name }}</strong><small>{{ lawyer.identity.subtitle }}</small></span></a>
+    <nav aria-label="Navegação do rodapé">@for (section of sections; track section.id) { <a [href]="'#' + section.id">{{ section.label }}</a> }</nav>
+    <div class="footer-bottom"><span>Portfólio profissional — {{ lawyer.identity.name }}</span>@if (lawyer.demo) { <span>Modelo fictício · Sem atendimento jurídico.</span> }</div>
+  </div>
+</footer>

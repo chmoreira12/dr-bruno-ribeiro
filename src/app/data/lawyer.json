@@ -10,7 +10,7 @@
   },
   "hero": {
     "eyebrow": "Direito Empresarial",
-    "description": "Assessoria jurídica para decisões e negócios."
+    "description": "Estratégia jurídica para negócios que precisam decidir com clareza."
   },
   "sections": [
     {
@@ -50,10 +50,11 @@
     {
       "id": "sobre",
       "label": "Sobre",
-      "title": "O Direito a serviço dos negócios.",
-      "intro": "Uma atuação voltada à realidade de empresários e gestores, combinando conhecimento jurídico, visão estratégica e comunicação objetiva.",
+      "title": "Visão jurídica. Mentalidade empresarial.",
+      "intro": "A advocacia empresarial exige compreender não apenas a legislação, mas também a realidade de quem empreende.",
       "paragraphs": [
-        "O trabalho reúne consultoria preventiva, análise de contratos e orientação societária, com atenção às necessidades de cada negócio e aos riscos jurídicos de suas decisões."
+        "Minha proposta de atuação é aproximar o Direito da rotina dos negócios, acompanhando decisões sobre contratos, relações societárias e prevenção de conflitos.",
+        "Cada demanda parte de uma análise do contexto da empresa, dos riscos envolvidos e dos caminhos juridicamente possíveis, com comunicação direta e acompanhamento responsável."
       ],
       "kind": "about",
       "enabled": true,
@@ -63,33 +64,33 @@
       "id": "trajetoria",
       "label": "Trajetória",
       "title": "Formação e experiência",
-      "intro": "Conhecimento jurídico, desenvolvimento profissional e visão empresarial.",
+      "intro": "Uma trajetória orientada à prática jurídica e à compreensão dos negócios.",
       "kind": "cards",
       "enabled": true,
       "items": [
         {
-          "title": "Formação acadêmica",
-          "description": "Bacharelado em Direito.",
+          "title": "Formação em Direito",
+          "description": "Base acadêmica em relações empresariais e obrigações.",
           "icon": "graduation",
-          "detail": "Base jurídica voltada à compreensão das relações empresariais, contratuais e societárias."
+          "detail": "Formação jurídica com estudos de Direito Civil, Empresarial e Processual, voltados à interpretação de contratos e à resolução de conflitos."
         },
         {
-          "title": "Aperfeiçoamento profissional",
-          "description": "Estudos em Direito Empresarial e Societário.",
+          "title": "Aprofundamento empresarial",
+          "description": "Estudos direcionados a contratos e sociedades.",
           "icon": "book",
-          "detail": "Desenvolvimento contínuo de conhecimentos em legislação empresarial, contratos e governança."
+          "detail": "Aperfeiçoamento em estruturação societária, acordos entre sócios, negociação de instrumentos contratuais e prevenção de riscos jurídicos."
         },
         {
-          "title": "Experiência profissional",
-          "description": "Consultoria e assessoria jurídica empresarial.",
+          "title": "Prática consultiva",
+          "description": "Assessoria jurídica para a rotina de empresas.",
           "icon": "briefcase",
-          "detail": "Atuação consultiva na análise de riscos, organização de relações comerciais e orientação jurídica a negócios."
+          "detail": "Análise de demandas empresariais, elaboração de orientações, revisão de documentos e suporte jurídico às decisões de gestão."
         },
         {
-          "title": "Carreira e desenvolvimento",
-          "description": "Atualização jurídica e visão estratégica.",
+          "title": "Evolução profissional",
+          "description": "Atualização permanente e visão estratégica.",
           "icon": "layers",
-          "detail": "Estudo contínuo da legislação e das práticas empresariais, com foco na comunicação clara e na análise de cada demanda."
+          "detail": "Acompanhamento de mudanças legislativas e práticas de governança, com atenção à comunicação objetiva e à realidade operacional das empresas."
         }
       ]
     },
@@ -97,7 +98,7 @@
       "id": "contato",
       "label": "Contato",
       "title": "Entre em contato",
-      "intro": "Canal de contato do portfólio.",
+      "intro": "Informações sobre o perfil e os canais de contato.",
       "kind": "contact",
       "enabled": true,
       "items": []
