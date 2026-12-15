@@ -7,7 +7,7 @@ Data: 15/12/2026. Repositório chmoreira12/dr-bruno-ribeiro. Branch main. Reposi
 | --- | --- | --- |
 | R00 | Arquitetura, documentação e direção visual | Implementado |
 | R01 | Bootstrap Angular, lockfile, JSON modular e tela provisória | Concluído — 5 testes e build aprovados em ambiente local |
-| R02 | Retrato original, hero definitivo, navbar e layout interativo | Interface e retrato aprovados separadamente; upload e validação integrada pendentes |
+| R02 | Retrato original, hero definitivo, navbar e layout interativo | Implementado; retrato integrado, validação conjunta pendente |
 | R03 | QA visual, responsividade, testes e build | Pendente |
 | R04 | Cloudflare e CI/CD, publicação autorizada | Pendente |
 | R05 | Replicação comercial | Pendente |
@@ -38,3 +38,6 @@ A cada checkpoint registrar data, commit de implementação real, testes efetiva
 
 ## R02 — retrato aprovado e preparação do hero
 - Proprietário aprovou entusiasticamente a interface R02 e o retrato original gerado posteriormente. Escolheu foto grande à direita com degradê lateral e inferior, mantendo o monograma BR na marca e como fallback. Preparado WebP 1122×1402, 148290 bytes, blob esperado 2d3dbf36e7770cd91a8cfa37636fd5fbc9d44d5a. CSS refinado para enquadramento, máscara transparente no início e empilhamento em tablet estreito. Layout de cards e demais módulos preservados. Imagem ainda não existe no GitHub; images.hero permanece null até upload confirmado. Próximo: conferir upload, ativar foto e atualizar teste de fallback; revisar desktop/mobile e executar npm run validate. Sem deploy.
+
+## R02 — integração do retrato
+- Upload do proprietário confirmado no commit `44af1424057da0293ab7cb02d518716b9c183b8e`: public/images/bruno-hero.webp, 148290 bytes, blob `2d3dbf36e7770cd91a8cfa37636fd5fbc9d44d5a` igual ao esperado. Nome correto, sem duplicatas. Ativado caminho images/bruno-hero.webp e dimensões 1122×1402 no JSON. CSS com máscara lateral e fade inferior já preparado na revisão anterior. Monograma BR permanece no cabeçalho e como fallback em caso de erro. Atualizado teste de imagem e acrescentado teste de fallback (nove testes previstos). Nenhuma dependência ou mudança nas demais seções. Próximo: git pull, npm run validate e inspeção visual desktop/mobile. Não executamos testes/build nem confirmamos enquadramento visual desta revisão. Sem deploy.

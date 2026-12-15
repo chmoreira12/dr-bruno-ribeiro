@@ -113,12 +113,12 @@
     "linkedin": null
   },
   "images": {
-    "hero": null,
+    "hero": "images/bruno-hero.webp",
     "about": null,
     "logo": null,
     "heroAlt": "Retrato ilustrativo de Bruno Ribeiro, personagem fictício, em escritório",
-    "heroWidth": 1200,
-    "heroHeight": 1500
+    "heroWidth": 1122,
+    "heroHeight": 1402
   },
   "seo": {
     "title": "Dr. Bruno Ribeiro | Advocacia Empresarial",

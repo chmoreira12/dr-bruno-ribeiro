@@ -68,7 +68,24 @@ describe('Bruno Ribeiro portfolio', () => {
       expect(root.querySelector(href)).not.toBeNull();
     }
     expect(root.querySelector('.contact-status')).not.toBeNull();
+    expect(root.querySelector('.hero-photo img')?.getAttribute('src')).toBe(lawyer.images.hero);
+  });
+  it('renders the approved portrait and restores the monogram if loading fails', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const root = fixture.nativeElement as HTMLElement;
+    const img = root.querySelector<HTMLImageElement>('.hero-photo img')!;
+    expect(img.getAttribute('src')).toBe(lawyer.images.hero);
+    expect(img.getAttribute('width')).toBe(String(lawyer.images.heroWidth));
+    expect(img.getAttribute('height')).toBe(String(lawyer.images.heroHeight));
+    expect(root.querySelector('.hero.with-photo')).not.toBeNull();
+    expect(root.querySelector('.hero-art')).toBeNull();
+    img.dispatchEvent(new Event('error'));
+    fixture.detectChanges();
+    expect(root.querySelector('.hero-photo')).toBeNull();
     expect(root.querySelector('.hero-art')).not.toBeNull();
+    expect(root.querySelector('.hero.with-photo')).toBeNull();
+    expect(root.querySelector('h1')?.textContent).toContain(lawyer.identity.name);
   });
   it('keeps fictional profile contacts and OAB unset', () => {
     expect(lawyer.demo).toBe(true);
