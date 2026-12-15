@@ -61,3 +61,6 @@ Trajetória está ativa imediatamente após Sobre, com quatro cards de formaçã
 - Retrato autorizado/gerado independente, sem recorte de mockup ou foto de pessoa real não autorizada.
 - npm ci + npm run validate aprovados; revisão visual local e aprovação do proprietário.
 - Nada publicado sem autorização.
+
+### Contato e especialização (R02)
+hero.specialization é opcional e exibido abaixo dos CTAs. O proprietário autorizou reutilizar seu WhatsApp profissional no campo portfolioWhatsapp para interessados no modelo; mensagem sobre o portfólio e identificação fictícia no rodapé permanecem. Número não é mostrado por extenso. Contatos do personagem continuam nulos.

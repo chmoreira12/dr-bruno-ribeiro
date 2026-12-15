@@ -21,7 +21,7 @@ export interface Lawyer {
   demo: boolean;
   portfolioWhatsapp: string | null;
   identity: { monogram: string; name: string; subtitle: string; registration: string; location: string };
-  hero: { eyebrow: string; description: string };
+  hero: { eyebrow: string; description: string; specialization?: string };
   sections: PortfolioSection[];
   contact: { phone: string | null; whatsapp: string | null; email: string | null; address: string | null; instagram: string | null; linkedin: string | null };
   images: { hero: string | null; about: string | null; logo: string | null; heroAlt: string; heroWidth: number; heroHeight: number };

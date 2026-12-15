@@ -30,7 +30,7 @@
           @if (firstSection; as section) { <a class="button primary" [href]="'#' + section.id">Conheça a atuação <span aria-hidden="true">↗</span></a> }
           @if (contactSection; as section) { <a class="button secondary" [href]="'#' + section.id">Contato <span aria-hidden="true">↗</span></a> }
         </div>
-        @if (lawyer.demo) { <p class="notice">Modelo de portfólio · Personagem fictício.</p> }
+        @if (lawyer.hero.specialization) { <p class="specialization"><span aria-hidden="true"></span>{{ lawyer.hero.specialization }}</p> }
       </div>
     </div>
     <div class="hero-rule" aria-hidden="true"></div>
@@ -65,7 +65,7 @@
           }
           @case ('contact') {
             <div class="contact-actions">
-              @if (whatsappHref; as href) { <a class="button primary" [href]="href" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="images/icons.svg#whatsapp"></use></svg>{{ lawyer.demo ? 'WhatsApp do portfólio' : 'Fale comigo' }}</a> }
+              @if (whatsappHref; as href) { <a class="button primary" [href]="href" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="images/icons.svg#whatsapp"></use></svg>Fale comigo</a> }
               @if (emailHref; as href) { <a class="button secondary" [href]="href"><svg aria-hidden="true"><use href="images/icons.svg#mail"></use></svg> E-mail</a> }
               @if (!whatsappHref && !emailHref) { <div class="contact-status"><svg aria-hidden="true"><use href="images/icons.svg#chat"></use></svg><p>Canal de contato ainda não configurado.</p></div> }
             </div>

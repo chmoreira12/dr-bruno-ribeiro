@@ -1,6 +1,6 @@
 {
   "demo": true,
-  "portfolioWhatsapp": null,
+  "portfolioWhatsapp": "+55 (21) 98898-1412",
   "identity": {
     "monogram": "BR",
     "name": "Dr. Bruno Ribeiro",
@@ -10,7 +10,8 @@
   },
   "hero": {
     "eyebrow": "Direito Empresarial",
-    "description": "Estratégia jurídica para negócios que precisam decidir com clareza."
+    "description": "Estratégia jurídica para negócios que precisam decidir com clareza.",
+    "specialization": "Atuação em Direito Empresarial e Societário"
   },
   "sections": [
     {
@@ -98,7 +99,7 @@
       "id": "contato",
       "label": "Contato",
       "title": "Entre em contato",
-      "intro": "Informações sobre o perfil e os canais de contato.",
+      "intro": "Entre em contato pelo WhatsApp para mais informações sobre o portfólio.",
       "kind": "contact",
       "enabled": true,
       "items": []

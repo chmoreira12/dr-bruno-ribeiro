@@ -58,16 +58,25 @@ describe('Bruno Ribeiro portfolio', () => {
     document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })); fixture.detectChanges();
     expect(button.getAttribute('aria-expanded')).toBe('false');
   });
-  it('has no broken internal links and no external contact in the unconfigured model', async () => {
+  it('has valid internal links and only the configured portfolio WhatsApp', async () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
     const root = fixture.nativeElement as HTMLElement;
-    for (const link of root.querySelectorAll('a[href]')) {
-      const href = link.getAttribute('href')!;
-      expect(href.startsWith('#')).toBe(true);
-      expect(root.querySelector(href)).not.toBeNull();
+    for (const link of root.querySelectorAll('a[href^="#"]')) {
+      expect(root.querySelector(link.getAttribute('href')!)).not.toBeNull();
     }
-    expect(root.querySelector('.contact-status')).not.toBeNull();
+    const external = Array.from(root.querySelectorAll<HTMLAnchorElement>('a[href]')).filter(link => !link.getAttribute('href')!.startsWith('#'));
+    expect(external.length).toBe(1);
+    expect(external[0].closest('#contato')).not.toBeNull();
+    expect(external[0].textContent?.trim()).toBe('Fale comigo');
+    const url = new URL(external[0].href);
+    expect(url.origin).toBe('https://wa.me');
+    expect(url.pathname).toBe('/' + lawyer.portfolioWhatsapp!.replace(/\D/g, ''));
+    expect(url.searchParams.get('text')).toContain('modelo de site');
+    expect(root.querySelector('#contato')?.textContent).not.toContain(lawyer.portfolioWhatsapp!);
+    expect(root.querySelector('.contact-status')).toBeNull();
+    expect(root.querySelector('.specialization')?.textContent?.trim()).toBe(lawyer.hero.specialization);
+    expect(root.querySelector('.footer-bottom')?.textContent).toContain('Modelo fictício');
     expect(root.querySelector('.hero-photo img')?.getAttribute('src')).toBe(lawyer.images.hero);
   });
   it('renders the approved portrait and restores the monogram if loading fails', async () => {
@@ -87,9 +96,9 @@ describe('Bruno Ribeiro portfolio', () => {
     expect(root.querySelector('.hero.with-photo')).toBeNull();
     expect(root.querySelector('h1')?.textContent).toContain(lawyer.identity.name);
   });
-  it('keeps fictional profile contacts and OAB unset', () => {
+  it('keeps the fictional professional contacts and OAB unset', () => {
     expect(lawyer.demo).toBe(true);
-    expect(lawyer.portfolioWhatsapp).toBeNull();
+    expect(lawyer.portfolioWhatsapp).toBeTruthy();
     expect(Object.values(lawyer.contact).every(v => v === null)).toBe(true);
     expect(lawyer.identity.registration).toBe('');
   });

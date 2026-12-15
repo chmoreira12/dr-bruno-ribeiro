@@ -49,7 +49,9 @@ svg { width: 24px; height: 24px; flex-shrink: 0; }
 .hero-eyebrow span { width: 32px; height: 1px; background: #b3ccd8; box-shadow: 0 0 12px #a4b7bf80; }
 .hero h1 { font-size: clamp(3.5rem,7vw,6.6rem); max-width: 10ch; margin: 20px 0 25px; font-weight: 550; letter-spacing: -.065em; }
 .lead { font-size: clamp(1.1rem,1.65vw,1.4rem); color: #d3dce0; max-width: 420px; }
-.identity-meta,.notice { font-size: .78rem; color: #b4c0c7; margin-top: 18px; }
+.identity-meta { font-size: .78rem; color: #b4c0c7; margin-top: 18px; }
+.specialization { display: flex; align-items: center; gap: 10px; margin-top: 21px; font-size: .85rem; color: #c1d0d8; }
+.specialization span { width: 6px; height: 6px; flex-shrink: 0; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px #a4b7bf70; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
 .button { display: inline-flex; justify-content: center; align-items: center; gap: 14px; padding: 14px 22px; min-height: 50px; border-radius: 9px; border: 1px solid transparent; font-size: .88rem; font-weight: 650; transition: transform .22s, background .22s, box-shadow .22s; }
 .primary { background: #d8e2e6; color: #1c292f; box-shadow: 0 6px 22px #9cb9c41c; }
