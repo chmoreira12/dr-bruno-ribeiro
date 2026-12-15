@@ -1,0 +1,35 @@
+<main class="foundation">
+  <div class="foundation-copy">
+    <div class="monogram" aria-hidden="true">{{ lawyer.identity.monogram }}</div>
+    <p class="eyebrow">{{ lawyer.hero.eyebrow }}</p>
+    <h1>{{ lawyer.identity.name }}</h1>
+    <p class="lead">{{ lawyer.hero.description }}</p>
+    <nav aria-label="Módulos previstos">
+      @for (section of sections; track section.id) {
+        <a [href]="'#' + section.id">{{ section.label }}</a>
+      }
+    </nav>
+    @if (lawyer.demo) { <p class="notice">Modelo de portfólio · Personagem fictício.</p> }
+  </div>
+  <div class="modules">
+    @for (section of sections; track section.id) {
+      <section [id]="section.id" class="module">
+        <p class="eyebrow">{{ section.label }}</p>
+        <h2>{{ section.title }}</h2>
+        <p>{{ section.intro }}</p>
+        @for (paragraph of section.paragraphs ?? []; track $index) { <p>{{ paragraph }}</p> }
+        @if (section.kind === 'cards') {
+          <div class="cards">
+            @for (item of section.items; track $index) {
+              <article class="card">
+                <svg aria-hidden="true"><use [attr.href]="'images/icons.svg#' + item.icon"></use></svg>
+                <h3>{{ item.title }}</h3><p>{{ item.description }}</p>
+                @if (item.detail) { <details><summary>Saiba mais</summary><p>{{ item.detail }}</p></details> }
+              </article>
+            }
+          </div>
+        }
+      </section>
+    }
+  </div>
+</main>

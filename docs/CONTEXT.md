@@ -1,0 +1,24 @@
+# Contexto e continuidade
+
+Data: 15/12/2026. Repositório chmoreira12/dr-bruno-ribeiro. Branch main. Repositório distinto da Helena. Estado inicial verificado: README apenas, commit 894507997954034b6cb1e3871f02147d4443e5e5, visibilidade pública e permissão push. Não alterar visibilidade sem autorização.
+
+## Checkpoints
+| Etapa | Entrega | Estado |
+| --- | --- | --- |
+| R00 | Arquitetura, documentação e direção visual | Implementado |
+| R01 | Bootstrap Angular, lockfile, JSON modular e tela provisória | Implementado, validação local pendente |
+| R02 | Retrato original, hero definitivo, navbar e layout interativo | Pendente |
+| R03 | QA visual, responsividade, testes e build | Pendente |
+| R04 | Cloudflare e CI/CD, publicação autorizada | Pendente |
+| R05 | Replicação comercial | Pendente |
+
+## Evidências e decisões
+- Pedido do proprietário: novo portfólio de advogado Bruno Ribeiro, moderno, clean, neutro, profissional, objetivo, cards animados e luzes. Primeira etapa no repositório com documentação suficiente para retomar em outro chat. Aprovou visual da Helena antes de pedir este segundo modelo; não copiar identidade visual.
+- Reutilização técnica: arquivos de configuração, lockfile real, schema modular e ícones genéricos de chmoreira12/dr-helena-monteiro, commit 66476dc90a8d0201bdb98b284b6065608a6974e0. Apenas nomes raiz do lockfile alterados e package.json renomeado; dependências e resoluções preservadas. Não copiar conteúdo, retrato ou número pessoal. Novo JSON com identidade BR, áreas iniciais e contatos nulos; conteúdo fictício, trajetória desativada.
+- Base inicial inclui cinco testes previstos, tokens neutros e uma tela provisória funcional com módulos e cards com elevação; não confundir com design final. Nenhum npm ci, teste, build ou renderização independente executado nesta sessão.
+- Retrato não gerado por indisponibilidade da geração de imagens; briefing em docs/reference/PORTRAIT.md. Sem imagem de terceiros ou caminho quebrado. Nenhum mockup final aprovado.
+- Próximo: gerar retrato original assim que ferramenta estiver disponível, aprovar e integrar em public/images/bruno-hero.webp. Validar base local com npm ci/npm run validate; implementar R02 com hero sem emenda, navbar, cards iluminados e layout próprio conforme DESIGN.md. Manter o repo Helena intacto.
+- Sem CI, domínio ou deploy. Verificar conteúdo e identificação de modelo antes de publicar.
+
+## Registro de continuidade
+A cada checkpoint registrar data, commit de implementação real, testes efetivamente executados, feedback, limitações e próximo passo. Não inventar resultados. Consultar git log para o SHA do commit inicial que contém este arquivo (não autorreferenciar SHA ainda inexistente).

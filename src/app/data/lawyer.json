@@ -1,0 +1,113 @@
+{
+  "demo": true,
+  "portfolioWhatsapp": null,
+  "identity": {
+    "monogram": "BR",
+    "name": "Dr. Bruno Ribeiro",
+    "subtitle": "Advocacia e Consultoria Jurídica",
+    "registration": "",
+    "location": ""
+  },
+  "hero": {
+    "eyebrow": "Advocacia e estratégia jurídica",
+    "description": "Clareza para decidir. Técnica para agir."
+  },
+  "sections": [
+    {
+      "id": "atuacao",
+      "label": "Áreas de atuação",
+      "title": "Soluções jurídicas",
+      "intro": "Assessoria e orientação para pessoas e empresas.",
+      "kind": "cards",
+      "enabled": true,
+      "items": [
+        {
+          "title": "Direito Empresarial",
+          "description": "Orientação jurídica para negócios.",
+          "icon": "business",
+          "detail": "Organização de relações empresariais, análise de riscos e assessoria preventiva."
+        },
+        {
+          "title": "Direito Contratual",
+          "description": "Segurança nas relações contratuais.",
+          "icon": "contract",
+          "detail": "Elaboração, revisão e análise de contratos e instrumentos jurídicos."
+        },
+        {
+          "title": "Direito Civil",
+          "description": "Direitos, obrigações e patrimônio.",
+          "icon": "civil",
+          "detail": "Orientação em relações patrimoniais, obrigações e responsabilidade civil."
+        },
+        {
+          "title": "Direito do Consumidor",
+          "description": "Orientação nas relações de consumo.",
+          "icon": "shield",
+          "detail": "Análise de questões relacionadas a produtos, serviços e relações de consumo."
+        }
+      ]
+    },
+    {
+      "id": "sobre",
+      "label": "Sobre",
+      "title": "Técnica, estratégia e proximidade.",
+      "intro": "Uma abordagem jurídica orientada pela análise cuidadosa de cada demanda, pela comunicação clara e pela responsabilidade.",
+      "paragraphs": [
+        "O perfil proposto combina consultoria preventiva, análise de contratos e orientação em questões civis e empresariais, com atenção às particularidades de cada caso."
+      ],
+      "kind": "about",
+      "enabled": true,
+      "items": []
+    },
+    {
+      "id": "trajetoria",
+      "label": "Trajetória",
+      "title": "Formação e atuação",
+      "intro": "Perfil profissional de exemplo.",
+      "kind": "cards",
+      "enabled": false,
+      "items": [
+        {
+          "title": "Formação jurídica",
+          "description": "Estudos em Direito.",
+          "icon": "graduation"
+        },
+        {
+          "title": "Aperfeiçoamento",
+          "description": "Atualização em legislação e prática jurídica.",
+          "icon": "book"
+        }
+      ]
+    },
+    {
+      "id": "contato",
+      "label": "Contato",
+      "title": "Entre em contato",
+      "intro": "Canal de contato do portfólio.",
+      "kind": "contact",
+      "enabled": true,
+      "items": []
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "whatsapp": null,
+    "email": null,
+    "address": null,
+    "instagram": null,
+    "linkedin": null
+  },
+  "images": {
+    "hero": null,
+    "about": null,
+    "logo": null,
+    "heroAlt": "Retrato ilustrativo de Bruno Ribeiro, personagem fictício, em escritório",
+    "heroWidth": 1200,
+    "heroHeight": 1500
+  },
+  "seo": {
+    "title": "Dr. Bruno Ribeiro | Advocacia e Consultoria Jurídica",
+    "description": "Modelo de portfólio jurídico com personagem fictício. Não oferece atendimento jurídico.",
+    "canonical": null
+  }
+}
