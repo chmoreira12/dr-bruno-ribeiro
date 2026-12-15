@@ -7,7 +7,7 @@ Data: 15/12/2026. Repositório chmoreira12/dr-bruno-ribeiro. Branch main. Reposi
 | --- | --- | --- |
 | R00 | Arquitetura, documentação e direção visual | Implementado |
 | R01 | Bootstrap Angular, lockfile, JSON modular e tela provisória | Concluído — 5 testes e build aprovados em ambiente local |
-| R02 | Retrato original, hero definitivo, navbar e layout interativo | Interface implementada; retrato e aceite pendentes |
+| R02 | Retrato original, hero definitivo, navbar e layout interativo | Interface e retrato aprovados separadamente; upload e validação integrada pendentes |
 | R03 | QA visual, responsividade, testes e build | Pendente |
 | R04 | Cloudflare e CI/CD, publicação autorizada | Pendente |
 | R05 | Replicação comercial | Pendente |
@@ -35,3 +35,6 @@ A cada checkpoint registrar data, commit de implementação real, testes efetiva
 ## R02 — evolução visual e editorial
 - Proprietário considerou tela simples; substituída fundação por composição completa: navbar sticky e menu mobile, hero com luz aço/grafite e monograma geométrico provisório até retrato, CTA de navegação, duas grades idênticas de cards com elevação e luz radial seguindo ponteiro, Sobre em painel editorial escuro, Contato e rodapé. Foto real futura já suportada por JSON e fallback de erro; não inventar asset. Conteúdo de trajetória e Sobre ampliado sem instituições, registros ou resultados inventados. Contato não configurado mantém status informativo, sem link falso. Indicação de ficção preservada.
 - Arquitetura modular e dependências intactas. Oito testes previstos (incluindo navegação mobile e destinos). Nenhum teste/build ou revisão visual desta revisão executado; R01 aprovado anteriormente. Próximo: git pull, npm run validate, revisar navegador e integrar retrato original. Sem publicação.
+
+## R02 — retrato aprovado e preparação do hero
+- Proprietário aprovou entusiasticamente a interface R02 e o retrato original gerado posteriormente. Escolheu foto grande à direita com degradê lateral e inferior, mantendo o monograma BR na marca e como fallback. Preparado WebP 1122×1402, 148290 bytes, blob esperado 2d3dbf36e7770cd91a8cfa37636fd5fbc9d44d5a. CSS refinado para enquadramento, máscara transparente no início e empilhamento em tablet estreito. Layout de cards e demais módulos preservados. Imagem ainda não existe no GitHub; images.hero permanece null até upload confirmado. Próximo: conferir upload, ativar foto e atualizar teste de fallback; revisar desktop/mobile e executar npm run validate. Sem deploy.

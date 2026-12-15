@@ -30,3 +30,6 @@ Testar 360, 390, 768, 1024, 1440px. Cards 4/2/1 colunas conforme largura, sem de
 
 ## R02 — implementação visual
 Interface completa implementada: hero grafite, monograma BR geométrico provisório com luz suave enquanto retrato não existe, máscara preparada para foto real; navbar sticky, dois grids iguais de 4/2/1 cards, luz radial localizada via pointermove e variáveis CSS, elevação de 8px, ícones, numeração editorial, detalhes nativos; Sobre e Contato em painéis escuros. Fundo mineral #e0e3e3 e superfície #f7f8f7, bordas #b4bec2 para contraste. Transições e iluminação decorativa desativadas em reduced motion. Conteúdo nunca depende de hover. Aceite visual/testes pendentes.
+
+## Retrato definitivo — escolha aprovada
+Retrato grande à direita (até 65%/840px), sem moldura. O degradê usa máscara alpha sobre grafite uniforme, totalmente transparente no início; fade inferior. Em largura até 760px, foto acima do texto. Monograma BR mantém função de marca e fallback. Enquadramento ajustado para preservar cabeça e rosto; validação visual com foto ainda pendente.

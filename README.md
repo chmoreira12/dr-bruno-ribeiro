@@ -11,7 +11,7 @@ Segundo modelo comercial de portfólio jurídico da coleção chmoreira12, com f
 - [PORTRAIT.md](docs/reference/PORTRAIT.md) — briefing do retrato original a gerar.
 
 ## Estado
-R00/R01 concluídos: documentação e base Angular com tela funcional provisória, dados modulares, tokens, ícones e cinco testes aprovados no ambiente local em R01 (oito testes previstos após R02). R02: layout completo implementado com navbar, hero, cards iluminados, Sobre, trajetória e contato; aceite visual e validação desta revisão pendentes. Retrato pendente; nenhuma imagem de Helena ou dado de contato pessoal reutilizado. Não há deploy, domínio ou CI configurados.
+R00/R01 concluídos: documentação e base Angular com tela funcional provisória, dados modulares, tokens, ícones e cinco testes aprovados no ambiente local em R01 (oito testes previstos após R02). R02: layout completo implementado com navbar, hero, cards iluminados, Sobre, trajetória e contato; aceite visual e validação desta revisão pendentes. Retrato original aprovado e otimizado em WebP; upload e integração pendentes. Nenhuma imagem de Helena ou dado de contato pessoal reutilizado. Não há deploy, domínio ou CI configurados.
 
 ## Execução local
 Node 24.18.1, npm 11.16.0, Angular 22.3.3, CLI 22.3.1, TypeScript 6.0.3. Mesmas resoluções do lockfile da base Helena; não requer instalar dependências adicionais.
