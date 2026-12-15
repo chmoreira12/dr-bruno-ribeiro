@@ -28,3 +28,6 @@ A cada checkpoint registrar data, commit de implementação real, testes efetiva
 
 ## R02 — definição de nicho
 - Proprietário solicitou uma área específica, em vez de várias especialidades. Escolhido Direito Empresarial pela aderência à identidade corporativa neutra e pela diferenciação do modelo Helena. Atualizados hero, subtítulo, Sobre, SEO e quatro cards de serviços empresariais: consultoria, contratos, societário e prevenção de conflitos. Mantida arquitetura modular, sem alterar dependências. Retrato e layout definitivo ainda pendentes; os cinco testes aprovados anteriormente se referem à base R01, não à revisão de conteúdo.
+
+## R02 — trajetória profissional
+- Proprietário solicitou mais uma seção abaixo do Sobre, com cards exatamente iguais aos de Atuação. Reativado módulo trajetoria no JSON, com título Formação e experiência e quatro itens fictícios genéricos (formação acadêmica, aperfeiçoamento profissional, experiência profissional, carreira e desenvolvimento). Mesmo kind cards e template/CSS existente, sem duplicação; todos com detalhes expansíveis. Menu atualizado automaticamente. Adicionado sexto teste para verificar ordem, quantidade, estrutura comum e navegação. Validação local desta revisão pendente. Retrato e layout definitivo continuam pendentes; Helena intacta.

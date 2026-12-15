@@ -62,20 +62,34 @@
     {
       "id": "trajetoria",
       "label": "Trajetória",
-      "title": "Formação e atuação",
-      "intro": "Perfil profissional de exemplo.",
+      "title": "Formação e experiência",
+      "intro": "Conhecimento jurídico, desenvolvimento profissional e visão empresarial.",
       "kind": "cards",
-      "enabled": false,
+      "enabled": true,
       "items": [
         {
-          "title": "Formação jurídica",
-          "description": "Estudos em Direito.",
-          "icon": "graduation"
+          "title": "Formação acadêmica",
+          "description": "Bacharelado em Direito.",
+          "icon": "graduation",
+          "detail": "Base jurídica voltada à compreensão das relações empresariais, contratuais e societárias."
         },
         {
-          "title": "Aperfeiçoamento",
-          "description": "Atualização em legislação e prática jurídica.",
-          "icon": "book"
+          "title": "Aperfeiçoamento profissional",
+          "description": "Estudos em Direito Empresarial e Societário.",
+          "icon": "book",
+          "detail": "Desenvolvimento contínuo de conhecimentos em legislação empresarial, contratos e governança."
+        },
+        {
+          "title": "Experiência profissional",
+          "description": "Consultoria e assessoria jurídica empresarial.",
+          "icon": "briefcase",
+          "detail": "Atuação consultiva na análise de riscos, organização de relações comerciais e orientação jurídica a negócios."
+        },
+        {
+          "title": "Carreira e desenvolvimento",
+          "description": "Atualização jurídica e visão estratégica.",
+          "icon": "layers",
+          "detail": "Estudo contínuo da legislação e das práticas empresariais, com foco na comunicação clara e na análise de cada demanda."
         }
       ]
     },

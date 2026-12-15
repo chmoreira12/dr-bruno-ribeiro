@@ -53,7 +53,7 @@ O array sections em lawyer.json controla ordem, menu e conteúdo. Cada módulo t
   ]
 }
 ```
-Trajetória está desativada por padrão para reduzir informações. Sobre, atuação empresarial e contato ativos. Não inventar títulos de instituições/registro ou contatos; placeholders nulos. portfolioWhatsapp separado dos contatos do profissional, só ativar com autorização e mensagem sobre o modelo. Em réplica real: alterar JSON, tokens, mídia e metadados estáticos; conferir resíduos de cliente, validade de links e normas de publicidade.
+Trajetória está ativa imediatamente após Sobre, com quatro cards de formação acadêmica, aperfeiçoamento profissional, experiência e carreira. Usa exatamente a mesma estrutura, estilos e detalhes expansíveis da Atuação. Ordem ativa: atuação empresarial, sobre, trajetória e contato. Conteúdo da trajetória é fictício e genérico, sem instituições, datas ou credenciais específicas. Não inventar títulos de instituições/registro ou contatos; placeholders nulos. portfolioWhatsapp separado dos contatos do profissional, só ativar com autorização e mensagem sobre o modelo. Em réplica real: alterar JSON, tokens, mídia e metadados estáticos; conferir resíduos de cliente, validade de links e normas de publicidade.
 
 ## Aceite
 - Design distinto da Helena, limpo, neutro, com boa legibilidade e cards bem separados do fundo.

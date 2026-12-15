@@ -32,6 +32,19 @@ describe('Bruno Ribeiro foundation', () => {
     const result = visibleSections([{...first,id:'publicacoes',items:[{...first.items[0],enabled:false},...first.items.slice(1)]}]);
     expect(result[0].items.length).toBe(first.items.length - 1);
   });
+  it('renders the career section immediately after about using the same card structure as practice', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    await fixture.whenStable();
+    const root = fixture.nativeElement as HTMLElement;
+    expect(root.querySelector('#sobre')?.nextElementSibling?.id).toBe('trajetoria');
+    const practiceCards = root.querySelectorAll('#atuacao .cards > .card');
+    const careerCards = root.querySelectorAll('#trajetoria .cards > .card');
+    expect(practiceCards.length).toBe(4);
+    expect(careerCards.length).toBe(practiceCards.length);
+    expect(root.querySelectorAll('#trajetoria .card details summary').length).toBe(4);
+    expect(root.querySelector('nav a[href="#trajetoria"]')?.textContent?.trim()).toBe('Trajetória');
+  });
   it('keeps fictional profile contacts and OAB unset', () => {
     expect(lawyer.demo).toBe(true);
     expect(lawyer.portfolioWhatsapp).toBeNull();
